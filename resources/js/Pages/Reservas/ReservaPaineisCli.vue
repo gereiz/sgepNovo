@@ -20,6 +20,7 @@ const excluiReserva = page.props.user.permissions.includes('excluir reserva');
 
 // const cliente = ref('');
 const reservas = ref([]);
+const todasReservasBs = ref([]);
 const itemRefs = ref([])
 const checkedPaineis = ref([]);
 // const listaClientes = ref(Object.keys(props.clientes).map(nome_fantasia => props.clientes[nome_fantasia]))
@@ -54,12 +55,49 @@ watch(idAno, (val) => {
 })
 
 watch(idCliente, (val) => {
-    getReservasCli(idBisemana.value)
+    if (val) {
+        getReservasCli(idBisemana.value)
+    } else {
+        reservas.value = todasReservasBs.value
+        clienteSel.value = ''
+    }
     clearChecked()
-
-
-
 })
+
+const clientesComReserva = computed(() => {
+    const baseList = todasReservasBs.value.length > 0 ? todasReservasBs.value : reservas.value;
+    return props.clientes.filter(cliente =>
+        baseList.some(reserva => Number(reserva.cliente_id) === Number(cliente.id))
+    );
+});
+
+const statusPiCliente = computed(() => {
+    if (!idCliente.value || !reservas.value || reservas.value.length === 0) {
+        return null;
+    }
+    const comPi = reservas.value.filter(r => Number(r.pi_ok) === 1).length;
+    const semPi = reservas.value.length - comPi;
+
+    if (comPi === reservas.value.length) {
+        return {
+            tipo: 'com_pi',
+            texto: 'ESTA RESERVA POSSUI PI',
+            detalhe: `${comPi} painel(is) com PI emitido`,
+        };
+    }
+    if (semPi === reservas.value.length) {
+        return {
+            tipo: 'sem_pi',
+            texto: 'ESTA RESERVA NÃO POSSUI PI',
+            detalhe: `${semPi} painel(is) aguardando emissão de PI`,
+        };
+    }
+    return {
+        tipo: 'parcial',
+        texto: 'ESTA RESERVA POSSUI PI PARCIAL',
+        detalhe: `${comPi} com PI • ${semPi} sem PI`,
+    };
+});
 
 function clienteLista({id, nome_fantasia, razao_social}) {
     return `${nome_fantasia ? nome_fantasia : razao_social}`
@@ -95,7 +133,9 @@ function getBisemanas() {
         listaBisemana.value = Object.values(res.data)
         // bsDisabled.value = false
         idBisemana.value = 0
+        idCliente.value = ''
         reservas.value = []
+        todasReservasBs.value = []
 
         bsFinal.value = 0
         reservaExtensiva.value = false
@@ -106,14 +146,16 @@ function getBisemanas() {
 }
 
 function getReservas(bs) {
+    idCliente.value = ''
 
     axios.post('/GetPaineisCli', {
         bsId: bs,
-        cliente: idCliente.value
+        cliente: null
     })
     .then((res) => {
 
         reservas.value = res.data.reservas
+        todasReservasBs.value = res.data.reservas
         paineis.value = res.data.paineis
 
         idents.length = 0
@@ -126,6 +168,10 @@ function getReservas(bs) {
 }
 
 function getReservasCli(bs) {
+    if (!idCliente.value) {
+        reservas.value = todasReservasBs.value
+        return
+    }
 
     axios.post('/GetPaineisCli', {
         bsId: bs,
@@ -293,7 +339,7 @@ const bsIntervalCount = computed(() => {
                         <label for="cliente">Cliente</label>
                         <multiselect :disabled="idBisemana == 0"
                             v-model="idCliente"
-                            :options="clientes"
+                            :options="clientesComReserva"
                             :custom-label="clienteLista"
                             selectLabel="Enter para selecionar"
                             :multiple="false"
@@ -367,6 +413,34 @@ const bsIntervalCount = computed(() => {
                 </div>
 
 
+            </div>
+
+            <!-- Status da PI do Cliente Selecionado -->
+            <div
+                v-if="statusPiCliente"
+                class="w-full mb-4 px-5 py-3.5 rounded-lg border-2 flex flex-col sm:flex-row items-center justify-between gap-2 shadow-sm"
+                :class="{
+                    'bg-emerald-50 border-emerald-500 text-emerald-800': statusPiCliente.tipo === 'com_pi',
+                    'bg-red-50 border-red-500 text-red-700': statusPiCliente.tipo === 'sem_pi',
+                    'bg-amber-50 border-amber-500 text-amber-800': statusPiCliente.tipo === 'parcial',
+                }"
+            >
+                <div class="flex items-center gap-3">
+                    <i
+                        class="text-2xl md:text-3xl"
+                        :class="{
+                            'fa-solid fa-circle-check text-emerald-600': statusPiCliente.tipo === 'com_pi',
+                            'fa-solid fa-triangle-exclamation text-red-600': statusPiCliente.tipo === 'sem_pi',
+                            'fa-solid fa-circle-exclamation text-amber-600': statusPiCliente.tipo === 'parcial',
+                        }"
+                    ></i>
+                    <span class="text-xl md:text-3xl font-extrabold tracking-wide uppercase">
+                        {{ statusPiCliente.texto }}
+                    </span>
+                </div>
+                <span class="text-sm md:text-base font-bold opacity-90">
+                    {{ statusPiCliente.detalhe }}
+                </span>
             </div>
 
             <!-- Card Principal -->

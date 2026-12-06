@@ -477,6 +477,7 @@ class ReservaController extends Controller
                                 'res.dt_reserva AS dt_reserva',
                                 'res.user_id AS user_id',
                                 'user.name AS user_name',
+                                'cli.id AS cliente_id',
                                 'cli.razao_social AS razao_social',
                                 'cli.nome_fantasia AS nome_fantasia')
             ->join('reservas AS res', 'res.outdoor_id', '=', 'outdoors.id')

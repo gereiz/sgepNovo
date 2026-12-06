@@ -82,8 +82,17 @@ function isParticipanteSelected(part) {
   return participantesSelected.value.includes(part.chave);
 }
 
-function toggleParticipante(part) {
-  if (!edit.value) return;
+function formatarOpcaoComissao(c) {
+  const nome = String(c?.nome || '').trim();
+  const valor = String(c?.valor_apresentavel || '').trim();
+  if (!valor || nome.toLowerCase() === valor.toLowerCase()) {
+    return nome || valor;
+  }
+  return `${nome} (${valor})`;
+}
+
+function toggleParticipante(part, forceZero = false) {
+  if (!edit.value && !forceZero) return;
   const chave = part.chave;
   const idx = participantesSelected.value.indexOf(chave);
   if (idx >= 0) {
@@ -92,14 +101,20 @@ function toggleParticipante(part) {
   } else {
     participantesSelected.value.push(chave);
 
-    // Seleciona regra padrão se existir
+    // Seleciona regra padrão se existir (ou 0% quando forçado, ex.: Equipe)
     let padraoId = 0;
     let padraoNome = '';
     let padraoTipo = 1;
     let padraoVal = 0;
     let padraoApresentavel = '';
 
-    if (comissoesAtivas.value.length > 0) {
+    if (forceZero) {
+      padraoId = -1;
+      padraoNome = 'Sem comissão';
+      padraoTipo = 1;
+      padraoVal = 0;
+      padraoApresentavel = '0%';
+    } else if (comissoesAtivas.value.length > 0) {
       const match = comissoesAtivas.value.find(c =>
         c.nome.toLowerCase().includes('padrão') || c.nome.toLowerCase().includes('padrao')
       ) || comissoesAtivas.value[0];
@@ -199,12 +214,24 @@ async function loadInitialData() {
     participantesOptions.value = parts;
     comissoesAtivas.value = comRes.data || [];
 
-    // Pre-seleciona usuário autenticado se nenhum selecionado ainda
-    const authId = page.props.auth?.user?.id;
-    if (authId && participantesSelected.value.length === 0) {
-      const userOpt = parts.find(p => p.pessoa_tipo === 'user' && Number(p.pessoa_id) === Number(authId));
-      if (userOpt) {
-        toggleParticipante(userOpt);
+    // Pre-seleciona primeiro o agente EQUIPE PROPAGANDA (0%) e em segundo o usuário autenticado
+    if (participantesSelected.value.length === 0) {
+      const equipeOpt =
+        parts.find(p => tirarAcentos(p.nome).trim().toLowerCase() === 'equipe propaganda') ||
+        parts.find(p => tirarAcentos(p.nome).trim().toLowerCase().includes('equipe propaganda')) ||
+        parts.find(p => tirarAcentos(p.nome).trim().toLowerCase() === 'equipe') ||
+        parts.find(p => tirarAcentos(p.nome).trim().toLowerCase().includes('equipe'));
+
+      if (equipeOpt) {
+        toggleParticipante(equipeOpt, true);
+      }
+
+      const authId = page.props.auth?.user?.id;
+      if (authId) {
+        const userOpt = parts.find(p => p.pessoa_tipo === 'user' && Number(p.pessoa_id) === Number(authId));
+        if (userOpt && (!equipeOpt || userOpt.chave !== equipeOpt.chave)) {
+          toggleParticipante(userOpt, false);
+        }
       }
     }
   } catch (error) {
@@ -442,7 +469,7 @@ const nextStep = (val) => {
             >
               <option :value="0" disabled>Selecione a regra...</option>
               <option v-for="c in comissoesAtivas" :key="c.id" :value="c.id">
-                {{ c.nome }} ({{ c.valor_apresentavel }})
+                {{ formatarOpcaoComissao(c) }}
               </option>
               <option :value="-1">Sem comissão (Isento / 0%)</option>
             </select>

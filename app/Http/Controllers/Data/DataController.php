@@ -93,7 +93,7 @@ class DataController extends Controller
         $result = $comissoes->map(function ($c) {
             $valorNumerico = (float) $c->valor;
             if ((int) $c->tipo_comissao === 1) {
-                $valorApresentavel = '% ' . number_format($valorNumerico, 2, ',', '.');
+                $valorApresentavel = number_format($valorNumerico, 0, ',', '.') . '%';
             } else {
                 $valorApresentavel = 'R$ ' . number_format($valorNumerico, 2, ',', '.');
             }
