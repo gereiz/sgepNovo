@@ -66,6 +66,21 @@ function getImage(i) {
                     <div class="relative w-full mb-3">
                         <!-- Checkbox -->
                         <input type="checkbox" ref="itemRefs" class="absolute top-2 left-2 border-0 checkbox checkbox-success z-20" />
+                        <!-- Ícone Painel Nobre / Convencional -->
+                        <img
+                            v-if="String(res.tipo) === '1'"
+                            class="absolute top-2 right-2 w-10 h-10 md:w-12 md:h-12 hover:scale-125 transition-all duration-300 z-20 drop-shadow-md"
+                            src="../../../../../public/storage/img/painel_nobre.png"
+                            alt="Painel Nobre"
+                            title="Painel Nobre"
+                        />
+                        <img
+                            v-else
+                            class="absolute top-2 right-2 w-10 h-10 md:w-12 md:h-12 hover:scale-125 transition-all duration-300 z-20 drop-shadow-md"
+                            src="../../../../../public/storage/img/painel_conv.png"
+                            alt="Painel Convencional"
+                            title="Painel Convencional"
+                        />
                         <!-- Imagem -->
                         <img class="w-full h-[25vh] object-cover rounded-t-xl z-10" :src="getImage(res.image_url)" alt="Foto-painel">
                     </div>

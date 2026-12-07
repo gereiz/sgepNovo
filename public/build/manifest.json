@@ -1,66 +1,66 @@
 {
-  "_AuthenticatedLayout-1cd1df9e.js": {
-    "file": "assets/AuthenticatedLayout-1cd1df9e.js",
+  "_AuthenticatedLayout-28a62464.js": {
+    "file": "assets/AuthenticatedLayout-28a62464.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js"
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js"
     ]
   },
-  "_CheckIcon-28cc627a.js": {
-    "file": "assets/CheckIcon-28cc627a.js",
+  "_CheckIcon-493f1e38.js": {
+    "file": "assets/CheckIcon-493f1e38.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_ClipboardDocumentCheckIcon-f67e811a.js": {
-    "file": "assets/ClipboardDocumentCheckIcon-f67e811a.js",
+  "_ClipboardDocumentCheckIcon-ae3c2d60.js": {
+    "file": "assets/ClipboardDocumentCheckIcon-ae3c2d60.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_ExclamationTriangleIcon-d5900105.js": {
-    "file": "assets/ExclamationTriangleIcon-d5900105.js",
+  "_ExclamationTriangleIcon-29be536c.js": {
+    "file": "assets/ExclamationTriangleIcon-29be536c.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_GuestLayout-ffe780ae.js": {
-    "file": "assets/GuestLayout-ffe780ae.js",
+  "_GuestLayout-53f3ff04.js": {
+    "file": "assets/GuestLayout-53f3ff04.js",
     "imports": [
       "__plugin-vue_export-helper-c27b6911.js",
       "resources/js/app.js"
     ]
   },
-  "_KpiCard-ed0a3f1d.js": {
-    "file": "assets/KpiCard-ed0a3f1d.js",
+  "_KpiCard-f0624131.js": {
+    "file": "assets/KpiCard-f0624131.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_PrimaryButton-fb2044fd.js": {
-    "file": "assets/PrimaryButton-fb2044fd.js",
+  "_PrimaryButton-1091d7be.js": {
+    "file": "assets/PrimaryButton-1091d7be.js",
     "imports": [
       "__plugin-vue_export-helper-c27b6911.js",
       "resources/js/app.js"
     ]
   },
-  "_TextInput-31e1b8d8.js": {
-    "file": "assets/TextInput-31e1b8d8.js",
+  "_TextInput-ea5e9180.js": {
+    "file": "assets/TextInput-ea5e9180.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_UserCircleIcon-ec29e69d.js": {
-    "file": "assets/UserCircleIcon-ec29e69d.js",
+  "_UserCircleIcon-3e36231f.js": {
+    "file": "assets/UserCircleIcon-3e36231f.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_XMarkIcon-671d05de.js": {
-    "file": "assets/XMarkIcon-671d05de.js",
+  "_XMarkIcon-614342ec.js": {
+    "file": "assets/XMarkIcon-614342ec.js",
     "imports": [
       "resources/js/app.js"
     ]
@@ -68,56 +68,56 @@
   "__plugin-vue_export-helper-c27b6911.js": {
     "file": "assets/_plugin-vue_export-helper-c27b6911.js"
   },
-  "_badge-5ca3995d.js": {
-    "file": "assets/badge-5ca3995d.js",
+  "_badge-0ec55cd2.js": {
+    "file": "assets/badge-0ec55cd2.js",
     "imports": [
       "resources/js/app-react.jsx"
     ]
   },
-  "_calendar-0d8e5143.js": {
-    "file": "assets/calendar-0d8e5143.js",
+  "_calendar-3196ccb5.js": {
+    "file": "assets/calendar-3196ccb5.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_calendar-range-6235d58e.js": {
-    "file": "assets/calendar-range-6235d58e.js",
+  "_calendar-range-9fff626b.js": {
+    "file": "assets/calendar-range-9fff626b.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_chart-2da56eb9.js": {
     "file": "assets/chart-2da56eb9.js"
   },
-  "_chevron-right-346e8f65.js": {
-    "file": "assets/chevron-right-346e8f65.js",
+  "_chevron-right-42792df0.js": {
+    "file": "assets/chevron-right-42792df0.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_circle-alert-ffcdb758.js": {
-    "file": "assets/circle-alert-ffcdb758.js",
+  "_circle-alert-0aee4ae8.js": {
+    "file": "assets/circle-alert-0aee4ae8.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_circle-check-aad59e07.js": {
-    "file": "assets/circle-check-aad59e07.js",
+  "_circle-check-2e9416b4.js": {
+    "file": "assets/circle-check-2e9416b4.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_clock-1b7e9a50.js": {
-    "file": "assets/clock-1b7e9a50.js",
+  "_clock-c8a34ed0.js": {
+    "file": "assets/clock-c8a34ed0.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_dialog-b3b5bc98.js": {
-    "file": "assets/dialog-b3b5bc98.js",
+  "_dialog-95beb964.js": {
+    "file": "assets/dialog-95beb964.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_funcionario-b96a7293.js": {
@@ -126,34 +126,41 @@
     ],
     "file": "assets/funcionario-b96a7293.js"
   },
-  "_functions-1352e57d.js": {
-    "file": "assets/functions-1352e57d.js",
+  "_functions-a8649706.js": {
+    "file": "assets/functions-a8649706.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
-      "_html2pdf-d5385840.js",
+      "_toastr-d21c17ef.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/app.js"
     ]
   },
-  "_html2canvas-8fa0cf9f.js": {
-    "file": "assets/html2canvas-8fa0cf9f.js",
+  "_html2canvas-bfc9b16c.js": {
+    "file": "assets/html2canvas-bfc9b16c.js",
     "imports": [
-      "_index-20d0a3c1.js",
-      "_html2pdf-d5385840.js"
+      "_index-eb89746b.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true
   },
-  "_html2pdf-d5385840.js": {
+  "_html2pdf-0fe10a0f.js": {
     "dynamicImports": [
-      "_html2canvas-8fa0cf9f.js",
+      "_html2canvas-bfc9b16c.js",
       "node_modules/dompurify/dist/purify.es.js",
       "node_modules/canvg/lib/index.es.js"
     ],
-    "file": "assets/html2pdf-d5385840.js",
+    "file": "assets/html2pdf-0fe10a0f.js",
     "imports": [
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ]
   },
-  "_index-20d0a3c1.js": {
+  "_index-88a9a821.js": {
+    "file": "assets/index-88a9a821.js",
+    "imports": [
+      "_chart-2da56eb9.js",
+      "resources/js/app.js"
+    ]
+  },
+  "_index-eb89746b.js": {
     "assets": [
       "assets/fa-brands-400-c411f119.woff2",
       "assets/fa-brands-400-bc844b5b.ttf",
@@ -166,27 +173,20 @@
       "assets/login_bg-e8a3ab50.jpg"
     ],
     "css": [
-      "assets/index-220769e6.css"
+      "assets/index-7c6867e2.css"
     ],
-    "file": "assets/index-20d0a3c1.js"
+    "file": "assets/index-eb89746b.js"
   },
-  "_index-9d06b341.js": {
-    "file": "assets/index-9d06b341.js",
+  "_layers-eaee599c.js": {
+    "file": "assets/layers-eaee599c.js",
     "imports": [
-      "_chart-2da56eb9.js",
-      "resources/js/app.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_layers-8458f2c7.js": {
-    "file": "assets/layers-8458f2c7.js",
+  "_loader-circle-a6d85218.js": {
+    "file": "assets/loader-circle-a6d85218.js",
     "imports": [
-      "_badge-5ca3995d.js"
-    ]
-  },
-  "_loader-circle-b6da6753.js": {
-    "file": "assets/loader-circle-b6da6753.js",
-    "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_maska-1eacf752.js": {
@@ -199,22 +199,22 @@
     ],
     "file": "assets/painel_conv-45a82d16.js"
   },
-  "_plus-cc65e906.js": {
-    "file": "assets/plus-cc65e906.js",
+  "_plus-82f95059.js": {
+    "file": "assets/plus-82f95059.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_refresh-ccw-34f4cf77.js": {
-    "file": "assets/refresh-ccw-34f4cf77.js",
+  "_refresh-ccw-bd9ea278.js": {
+    "file": "assets/refresh-ccw-bd9ea278.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_refresh-cw-54c3b509.js": {
-    "file": "assets/refresh-cw-54c3b509.js",
+  "_refresh-cw-cf1aae35.js": {
+    "file": "assets/refresh-cw-cf1aae35.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_regiao-35565801.js": {
@@ -229,47 +229,47 @@
     ],
     "file": "assets/servico-a17c8dc2.js"
   },
-  "_sliders-horizontal-3139ee0f.js": {
-    "file": "assets/sliders-horizontal-3139ee0f.js",
+  "_sliders-horizontal-720aa17f.js": {
+    "file": "assets/sliders-horizontal-720aa17f.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_sweetalert2.esm.all-df3a4912.js": {
     "file": "assets/sweetalert2.esm.all-df3a4912.js"
   },
-  "_textarea-74bcb25e.js": {
-    "file": "assets/textarea-74bcb25e.js",
+  "_textarea-854a82dd.js": {
+    "file": "assets/textarea-854a82dd.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_toastr-8e417190.js": {
-    "file": "assets/toastr-8e417190.js",
+  "_toastr-15239ac2.js": {
+    "file": "assets/toastr-15239ac2.js",
     "imports": [
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ]
   },
-  "_toastr-f5a53f2f.js": {
+  "_toastr-d21c17ef.js": {
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/toastr-f5a53f2f.js",
+    "file": "assets/toastr-d21c17ef.js",
     "imports": [
-      "_toastr-8e417190.js"
+      "_toastr-15239ac2.js"
     ]
   },
-  "_transition-c8ffd7d4.js": {
-    "file": "assets/transition-c8ffd7d4.js",
+  "_transition-46363922.js": {
+    "file": "assets/transition-46363922.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
-  "_trash-2-e51e0ce8.js": {
-    "file": "assets/trash-2-e51e0ce8.js",
+  "_trash-2-4ab169d4.js": {
+    "file": "assets/trash-2-4ab169d4.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
   "_trix-70f68539.js": {
@@ -278,20 +278,20 @@
     ],
     "file": "assets/trix-70f68539.js"
   },
-  "_tv-ad8d5fc7.js": {
-    "file": "assets/tv-ad8d5fc7.js",
+  "_tv-ee585c69.js": {
+    "file": "assets/tv-ee585c69.js",
     "imports": [
-      "_badge-5ca3995d.js"
+      "_badge-0ec55cd2.js"
     ]
   },
-  "_vue-multiselect.esm-942ec247.js": {
-    "file": "assets/vue-multiselect.esm-942ec247.js",
+  "_vue-multiselect.esm-f6fcfce1.js": {
+    "file": "assets/vue-multiselect.esm-f6fcfce1.js",
     "imports": [
       "resources/js/app.js"
     ]
   },
   "index.css": {
-    "file": "assets/index-220769e6.css",
+    "file": "assets/index-7c6867e2.css",
     "isEntry": true,
     "src": "resources/css/app.css"
   },
@@ -328,10 +328,10 @@
     "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.woff2"
   },
   "node_modules/canvg/lib/index.es.js": {
-    "file": "assets/index.es-04d0a349.js",
+    "file": "assets/index.es-9cd0e093.js",
     "imports": [
-      "_index-20d0a3c1.js",
-      "_html2pdf-d5385840.js"
+      "_index-eb89746b.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/canvg/lib/index.es.js"
@@ -342,7 +342,7 @@
     "src": "node_modules/dompurify/dist/purify.es.js"
   },
   "resources/css/app.css": {
-    "file": "assets/index-220769e6.css",
+    "file": "assets/index-7c6867e2.css",
     "isEntry": true,
     "src": "resources/css/app.css"
   },
@@ -350,15 +350,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/PisGeradas-35101bca.js",
+    "file": "assets/PisGeradas-50ec09ce.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Arquivos/PisGeradas.vue"
@@ -367,41 +367,41 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/VendasGeradas-4e27c0ee.js",
+    "file": "assets/VendasGeradas-6c0a5a7a.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_index-20d0a3c1.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js"
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Arquivos/VendasGeradas.vue"
   },
   "resources/js/Pages/Auth/ConfirmPassword.vue": {
-    "file": "assets/ConfirmPassword-6c3beec6.js",
+    "file": "assets/ConfirmPassword-74e9fc1b.js",
     "imports": [
       "resources/js/app.js",
-      "_GuestLayout-ffe780ae.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_GuestLayout-53f3ff04.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Auth/ConfirmPassword.vue"
   },
   "resources/js/Pages/Auth/ForgotPassword.vue": {
-    "file": "assets/ForgotPassword-80f9e433.js",
+    "file": "assets/ForgotPassword-f0782c17.js",
     "imports": [
       "resources/js/app.js",
-      "_GuestLayout-ffe780ae.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_GuestLayout-53f3ff04.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
@@ -411,48 +411,48 @@
     "assets": [
       "assets/logo-d61f7a73.png"
     ],
-    "file": "assets/Login-888cd82a.js",
+    "file": "assets/Login-46a85350.js",
     "imports": [
       "resources/js/app.js",
-      "_TextInput-31e1b8d8.js",
-      "_index-20d0a3c1.js"
+      "_TextInput-ea5e9180.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Auth/Login.vue"
   },
   "resources/js/Pages/Auth/Register.vue": {
-    "file": "assets/Register-5dea3379.js",
+    "file": "assets/Register-2928a7f8.js",
     "imports": [
       "resources/js/app.js",
-      "_GuestLayout-ffe780ae.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_GuestLayout-53f3ff04.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Auth/Register.vue"
   },
   "resources/js/Pages/Auth/ResetPassword.vue": {
-    "file": "assets/ResetPassword-2efcbf1a.js",
+    "file": "assets/ResetPassword-975d7b4b.js",
     "imports": [
       "resources/js/app.js",
-      "_GuestLayout-ffe780ae.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_GuestLayout-53f3ff04.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Auth/ResetPassword.vue"
   },
   "resources/js/Pages/Auth/VerifyEmail.vue": {
-    "file": "assets/VerifyEmail-f0883837.js",
+    "file": "assets/VerifyEmail-ce2eff4d.js",
     "imports": [
       "resources/js/app.js",
-      "_GuestLayout-ffe780ae.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_GuestLayout-53f3ff04.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
@@ -462,17 +462,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddCliente-10de8f09.js",
+    "file": "assets/AddCliente-17c37b21.js",
     "imports": [
       "resources/js/Pages/Clientes/Components/FormAdd/StepOne.vue",
       "resources/js/Pages/Clientes/Components/FormAdd/StepTwo.vue",
       "resources/js/Pages/Clientes/Components/FormAdd/StepThree.vue",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/app.js",
-      "_CheckIcon-28cc627a.js",
+      "_CheckIcon-493f1e38.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/AddCliente.vue"
@@ -481,24 +481,24 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelCliente-bf2faf97.js",
+    "file": "assets/DelCliente-44004aae.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/DelCliente.vue"
   },
   "resources/js/Pages/Clientes/Components/FormAdd/DelComissaoServ.vue": {
-    "file": "assets/DelComissaoServ-b1e015cd.js",
+    "file": "assets/DelComissaoServ-edc0c04c.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/FormAdd/DelComissaoServ.vue"
@@ -507,13 +507,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepOne-9440d14b.js",
+    "file": "assets/StepOne-2a63837b.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/FormAdd/StepOne.vue"
@@ -522,13 +522,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepThree-73e4ad2e.js",
+    "file": "assets/StepThree-d383b846.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/FormAdd/StepThree.vue"
@@ -537,13 +537,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepTwo-fc501c57.js",
+    "file": "assets/StepTwo-0318c90c.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/Components/FormAdd/StepTwo.vue"
@@ -555,22 +555,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaClientes-75b2b1a9.js",
+    "file": "assets/ListaClientes-9759a3a6.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/Pages/Clientes/Components/AddCliente.vue",
       "resources/js/Pages/Clientes/Components/DelCliente.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
       "resources/js/Pages/Clientes/Components/FormAdd/StepOne.vue",
       "_maska-1eacf752.js",
       "resources/js/Pages/Clientes/Components/FormAdd/StepTwo.vue",
       "resources/js/Pages/Clientes/Components/FormAdd/StepThree.vue",
-      "_CheckIcon-28cc627a.js"
+      "_CheckIcon-493f1e38.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Clientes/ListaClientes.vue"
@@ -579,32 +579,32 @@
     "assets": [
       "assets/settings-dc98fac7.png"
     ],
-    "file": "assets/BtnConfig-b988f583.js",
+    "file": "assets/BtnConfig-0e3e91d2.js",
     "imports": [
       "resources/js/app.js",
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Components/BtnConfig.vue"
   },
   "resources/js/Pages/Components/CustomerChart.vue": {
-    "file": "assets/CustomerChart-0965bb8d.js",
+    "file": "assets/CustomerChart-37dee87b.js",
     "imports": [
-      "_index-9d06b341.js",
+      "_index-88a9a821.js",
       "_chart-2da56eb9.js",
       "resources/js/app.js",
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Components/CustomerChart.vue"
   },
   "resources/js/Pages/Components/SalesChart.vue": {
-    "file": "assets/SalesChart-ffa24616.js",
+    "file": "assets/SalesChart-0a1abe4e.js",
     "imports": [
-      "_index-9d06b341.js",
+      "_index-88a9a821.js",
       "_chart-2da56eb9.js",
       "resources/js/app.js",
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Components/SalesChart.vue"
@@ -613,15 +613,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Configuracoes-0e85f4b0.js",
+    "file": "assets/Configuracoes-751d79be.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Configuracoes.vue"
@@ -630,12 +630,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddAno-22493b6f.js",
+    "file": "assets/AddAno-db092f88.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Gerais/AddAno.vue"
@@ -644,12 +644,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddPermissao copy-0d51dd63.js",
+    "file": "assets/AddPermissao copy-54650e70.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Gerais/AddPermissao copy.vue"
@@ -658,16 +658,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddRegra-f776e4dd.js",
+    "file": "assets/AddRegra-b4a8f18f.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Config/Gerais/TabelaRegras.vue",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Config/Gerais/Regras/AddPermissaoRegra.vue"
     ],
     "isDynamicEntry": true,
@@ -677,12 +677,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddPermissaoRegra-3fdc3415.js",
+    "file": "assets/AddPermissaoRegra-724905b4.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Gerais/Regras/AddPermissaoRegra.vue"
@@ -691,13 +691,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TabelaRegras-09053224.js",
+    "file": "assets/TabelaRegras-83cb0689.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Config/Gerais/Regras/AddPermissaoRegra.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Gerais/TabelaRegras.vue"
@@ -711,18 +711,18 @@
       "assets/AddTextoPadrao-07697fff.css",
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddTextoPadrao-3d4fb096.js",
+    "file": "assets/AddTextoPadrao-120a4c5f.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Config/Textos/Components/AddTipoTexto.vue",
       "_trix-70f68539.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Textos/AddTextoPadrao.vue"
@@ -731,15 +731,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddTipoTexto-b54f7959.js",
+    "file": "assets/AddTipoTexto-3da570a1.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_XMarkIcon-671d05de.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_XMarkIcon-614342ec.js",
+      "_transition-46363922.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Textos/Components/AddTipoTexto.vue"
@@ -748,16 +748,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TextosPadrao-4210ec39.js",
+    "file": "assets/TextosPadrao-03bfbffb.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Components/BtnConfig.vue",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Textos/TextosPadrao.vue"
@@ -766,16 +766,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TipoTexto-925aaa88.js",
+    "file": "assets/TipoTexto-d9da6783.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Config/Textos/Components/AddTipoTexto.vue",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "_sweetalert2.esm.all-df3a4912.js"
     ],
     "isDynamicEntry": true,
@@ -785,17 +785,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddUsuario-a14d8646.js",
+    "file": "assets/AddUsuario-9ecc637f.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Config/Usuarios/Components/Add/FormAddUsuario.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Add/AddUsuario.vue"
@@ -804,26 +804,26 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormAddUsuario-5b542f8d.js",
+    "file": "assets/FormAddUsuario-d99bc716.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Add/FormAddUsuario.vue"
   },
   "resources/js/Pages/Config/Usuarios/Components/Del/DelUsuario.vue": {
-    "file": "assets/DelUsuario-9e8bd726.js",
+    "file": "assets/DelUsuario-cc1b71dc.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Del/DelUsuario.vue"
@@ -832,17 +832,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditUsuario-cb2974fb.js",
+    "file": "assets/EditUsuario-1d032c68.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Config/Usuarios/Components/Edit/FormEditUsuario.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Edit/EditUsuario.vue"
@@ -851,14 +851,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormEditUsuario-00e59c5d.js",
+    "file": "assets/FormEditUsuario-d1c35d56.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Edit/FormEditUsuario.vue"
@@ -867,21 +867,21 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridUsuario-875c5053.js",
+    "file": "assets/GridUsuario-153f5568.js",
     "imports": [
       "_funcionario-b96a7293.js",
       "resources/js/app.js",
       "resources/js/Pages/Config/Usuarios/Components/Edit/EditUsuario.vue",
       "resources/js/Pages/Config/Usuarios/Components/Del/DelUsuario.vue",
       "resources/js/Pages/Config/Usuarios/Components/Permissoes/Permissoes.vue",
-      "_index-20d0a3c1.js",
+      "_index-eb89746b.js",
       "resources/js/Pages/Config/Usuarios/Components/Edit/FormEditUsuario.vue",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
       "resources/js/Pages/Config/Usuarios/Components/Permissoes/FormPermissoes.vue"
     ],
     "isDynamicEntry": true,
@@ -891,14 +891,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormPermissoes-7cba9c02.js",
+    "file": "assets/FormPermissoes-a90e380c.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Permissoes/FormPermissoes.vue"
@@ -907,17 +907,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Permissoes-8e07164e.js",
+    "file": "assets/Permissoes-67d80aee.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Config/Usuarios/Components/Permissoes/FormPermissoes.vue",
-      "_toastr-8e417190.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-15239ac2.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Config/Usuarios/Components/Permissoes/Permissoes.vue"
@@ -926,23 +926,23 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaUsuarios-16d6fc46.js",
+    "file": "assets/ListaUsuarios-fe2a437c.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Config/Usuarios/Components/GridUsuario.vue",
       "resources/js/Pages/Config/Usuarios/Components/Add/AddUsuario.vue",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
       "_funcionario-b96a7293.js",
       "resources/js/Pages/Config/Usuarios/Components/Edit/EditUsuario.vue",
       "resources/js/Pages/Config/Usuarios/Components/Edit/FormEditUsuario.vue",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "resources/js/Pages/Config/Usuarios/Components/Del/DelUsuario.vue",
       "resources/js/Pages/Config/Usuarios/Components/Permissoes/Permissoes.vue",
       "resources/js/Pages/Config/Usuarios/Components/Permissoes/FormPermissoes.vue",
@@ -955,18 +955,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Dashboard-3580d03e.js",
+    "file": "assets/Dashboard-08e3fc6a.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_index-20d0a3c1.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_index-eb89746b.js",
       "resources/js/Pages/Components/SalesChart.vue",
       "resources/js/Pages/Components/CustomerChart.vue",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-9d06b341.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-88a9a821.js",
       "_chart-2da56eb9.js"
     ],
     "isDynamicEntry": true,
@@ -979,15 +979,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/CadBairro-9e8491ae.js",
+    "file": "assets/CadBairro-1d545fb7.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Enderecos/CadBairro.vue"
@@ -996,17 +996,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/CadCidade-87899d19.js",
+    "file": "assets/CadCidade-94dcf108.js",
     "imports": [
       "resources/js/app.js",
       "_regiao-35565801.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Enderecos/Components/FormAddCidade.vue",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Enderecos/CadCidade.vue"
@@ -1015,16 +1015,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/CadRegiao-38f778a7.js",
+    "file": "assets/CadRegiao-f888dd76.js",
     "imports": [
       "resources/js/app.js",
       "_regiao-35565801.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Enderecos/CadRegiao.vue"
@@ -1033,12 +1033,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormAddCidade-bee6e5c7.js",
+    "file": "assets/FormAddCidade-310dbde1.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Enderecos/Components/FormAddCidade.vue"
@@ -1047,15 +1047,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/CadastroComissoes-dad4d228.js",
+    "file": "assets/CadastroComissoes-49be8fc5.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/CadastroComissoes.vue"
@@ -1064,16 +1064,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ComissoesPagas-702fb12f.js",
+    "file": "assets/ComissoesPagas-1cafd2ef.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Relatorios/Financeiro/RelComissoes.vue",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/ComissoesPagas/ComissoesPagas.vue"
@@ -1082,12 +1082,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelCentroCusto-00f0ef40.js",
+    "file": "assets/DelCentroCusto-2f336a53.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/DelCentroCusto.vue"
@@ -1096,12 +1096,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditCentroCusto-2bfdaa0d.js",
+    "file": "assets/EditCentroCusto-fba6d678.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/EditCentroCusto.vue"
@@ -1110,13 +1110,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaCentroCusto-d0ee6a5b.js",
+    "file": "assets/ListaCentroCusto-f7f37d02.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/TabelaCentroCustos.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/DelCentroCusto.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/EditCentroCusto.vue"
     ],
@@ -1127,14 +1127,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TabelaCentroCustos-1bd865de.js",
+    "file": "assets/TabelaCentroCustos-4c37782d.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/DelCentroCusto.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/EditCentroCusto.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js"
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/TabelaCentroCustos.vue"
@@ -1143,13 +1143,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddLancamento-89d31448.js",
+    "file": "assets/AddLancamento-c151048e.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "_maska-1eacf752.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/AddLancamento.vue"
@@ -1158,12 +1158,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelLancamento-d24cba06.js",
+    "file": "assets/DelLancamento-c984bf82.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/DelLancamento.vue"
@@ -1172,13 +1172,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditLancamento-0d792290.js",
+    "file": "assets/EditLancamento-7af8bbad.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "_maska-1eacf752.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/EditLancamento.vue"
@@ -1187,14 +1187,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaLancamento-be8892d0.js",
+    "file": "assets/ListaLancamento-5b5cd989.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/TabelaLancamentos.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/AddLancamento.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/EditLancamento.vue",
       "_maska-1eacf752.js",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/DelLancamento.vue"
@@ -1206,14 +1206,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TabelaLancamentos-08905426.js",
+    "file": "assets/TabelaLancamentos-fb510974.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/EditLancamento.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/DelLancamento.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "_maska-1eacf752.js"
     ],
     "isDynamicEntry": true,
@@ -1223,12 +1223,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelTipoLancamento-f3e12b0b.js",
+    "file": "assets/DelTipoLancamento-ebdf8e3d.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/DelTipoLancamento.vue"
@@ -1237,12 +1237,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditTipoLancamento-8884b34b.js",
+    "file": "assets/EditTipoLancamento-1947e410.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/EditTipoLancamento.vue"
@@ -1251,13 +1251,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaTipoLancamento-a909299d.js",
+    "file": "assets/ListaTipoLancamento-9e698635.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/TabelaTipoLancamento.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/EditTipoLancamento.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/DelTipoLancamento.vue"
     ],
@@ -1268,26 +1268,26 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/TabelaTipoLancamento-23c45e3f.js",
+    "file": "assets/TabelaTipoLancamento-0c4cd767.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/EditTipoLancamento.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/DelTipoLancamento.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js"
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/TabelaTipoLancamento.vue"
   },
   "resources/js/Pages/Financeiro/Components/Comissoes/AddComissao.vue": {
-    "file": "assets/AddComissao-27156002.js",
+    "file": "assets/AddComissao-68093c9e.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/AddComissao.vue"
@@ -1296,25 +1296,25 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormAddComissao-5fdd0c33.js",
+    "file": "assets/FormAddComissao-d67fe28d.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/FormAddComissao.vue"
   },
   "resources/js/Pages/Financeiro/Components/Comissoes/Servico/DelComissaoServ.vue": {
-    "file": "assets/DelComissaoServ-77853b42.js",
+    "file": "assets/DelComissaoServ-11aeb0df.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Servico/DelComissaoServ.vue"
@@ -1323,18 +1323,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditComissaoServ-808b288c.js",
+    "file": "assets/EditComissaoServ-223b73bb.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/FormEditComissaoServ.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Servico/EditComissaoServ.vue"
@@ -1343,15 +1343,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormEditComissaoServ-68b3eb43.js",
+    "file": "assets/FormEditComissaoServ-45cc0dcb.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Servico/FormEditComissaoServ.vue"
@@ -1360,33 +1360,33 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridComissaoServ-ccd1f5f7.js",
+    "file": "assets/GridComissaoServ-19994be1.js",
     "imports": [
       "_servico-a17c8dc2.js",
-      "_functions-1352e57d.js",
+      "_functions-a8649706.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/EditComissaoServ.vue",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/DelComissaoServ.vue",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_html2pdf-d5385840.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/FormEditComissaoServ.vue",
       "_maska-1eacf752.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Servico/GridComissaoServ.vue"
   },
   "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/DelComissaoUsu.vue": {
-    "file": "assets/DelComissaoUsu-198104c6.js",
+    "file": "assets/DelComissaoUsu-2a80e035.js",
     "imports": [
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "resources/js/app.js",
-      "_transition-c8ffd7d4.js"
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/DelComissaoUsu.vue"
@@ -1395,18 +1395,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditComissaoUsu-8697ce08.js",
+    "file": "assets/EditComissaoUsu-7abeca35.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/FormEditComissaoUsu.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/DelComissaoUsu.vue"
     ],
     "isDynamicEntry": true,
@@ -1416,18 +1416,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormEditComissaoUsu-3b3b8ada.js",
+    "file": "assets/FormEditComissaoUsu-1d38168f.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/DelComissaoUsu.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/FormEditComissaoUsu.vue"
@@ -1436,21 +1436,21 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridComissaoUsu-01da8c84.js",
+    "file": "assets/GridComissaoUsu-54511757.js",
     "imports": [
       "_funcionario-b96a7293.js",
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/EditComissaoUsu.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/FormEditComissaoUsu.vue",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/DelComissaoUsu.vue",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/GridComissaoUsu.vue"
@@ -1459,27 +1459,27 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddFuncao-a62854ac.js",
+    "file": "assets/AddFuncao-c62f724f.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Funcoes_/FormAddFuncao.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/AddFuncao.vue"
   },
   "resources/js/Pages/Financeiro/Components/Funcoes_/DelFuncao.vue": {
-    "file": "assets/DelFuncao-5ed57605.js",
+    "file": "assets/DelFuncao-d30cb1d4.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/DelFuncao.vue"
@@ -1488,17 +1488,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditFuncao-d4890fdb.js",
+    "file": "assets/EditFuncao-e7b8d85e.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Funcoes_/FormEditFuncao.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/EditFuncao.vue"
@@ -1507,12 +1507,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormAddFuncao-4be9262a.js",
+    "file": "assets/FormAddFuncao-b8bdfba9.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/FormAddFuncao.vue"
@@ -1521,14 +1521,14 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormEditFuncao-4b372302.js",
+    "file": "assets/FormEditFuncao-7ee242d0.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/FormEditFuncao.vue"
@@ -1540,19 +1540,19 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridFuncao-e72e1cec.js",
+    "file": "assets/GridFuncao-057d60fc.js",
     "imports": [
       "resources/js/Pages/Financeiro/Components/Funcoes_/EditFuncao.vue",
       "resources/js/Pages/Financeiro/Components/Funcoes_/DelFuncao.vue",
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Funcoes_/FormEditFuncao.vue",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Funcoes_/GridFuncao.vue"
@@ -1561,16 +1561,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddServico-1e42dc58.js",
+    "file": "assets/AddServico-b17be012.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Servicos/FormAddServico.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js"
+      "_toastr-d21c17ef.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/AddServico.vue"
@@ -1579,16 +1579,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelServico-10070099.js",
+    "file": "assets/DelServico-7c74ee3e.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-15239ac2.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/DelServico.vue"
@@ -1597,18 +1597,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/EditServico-24c2fae3.js",
+    "file": "assets/EditServico-8b2aa316.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Financeiro/Components/Servicos/FormEditServico.vue",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/EditServico.vue"
@@ -1617,13 +1617,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormAddServico-f01fa499.js",
+    "file": "assets/FormAddServico-95a57836.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/FormAddServico.vue"
@@ -1632,15 +1632,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/FormEditServico-50cacd52.js",
+    "file": "assets/FormEditServico-6c15b43a.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/FormEditServico.vue"
@@ -1649,21 +1649,21 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridServico-9d92607c.js",
+    "file": "assets/GridServico-c3f6eba1.js",
     "imports": [
       "_servico-a17c8dc2.js",
-      "_functions-1352e57d.js",
+      "_functions-a8649706.js",
       "resources/js/Pages/Financeiro/Components/Servicos/EditServico.vue",
       "resources/js/Pages/Financeiro/Components/Servicos/DelServico.vue",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_html2pdf-d5385840.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Servicos/FormEditServico.vue",
       "_maska-1eacf752.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js"
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/Components/Servicos/GridServico.vue"
@@ -1672,18 +1672,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ControleCaixa-5fbdb3a1.js",
+    "file": "assets/ControleCaixa-22e757a0.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/ListaCentroCusto.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/Lancamentos/ListaLancamento.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/TipoLancamento/ListaTipoLancamento.vue",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/TabelaCentroCustos.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/DelCentroCusto.vue",
       "resources/js/Pages/Financeiro/Components/Caixa/CentroDeCustos/EditCentroCusto.vue",
@@ -1703,15 +1703,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/LancamentosCaixa-a3887dba.js",
+    "file": "assets/LancamentosCaixa-9a7258d5.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Financeiro/LancamentosCaixa.vue"
@@ -1720,24 +1720,24 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaComissoes-4e477c60.js",
+    "file": "assets/ListaComissoes-fc83d9a9.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-8e417190.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/GridComissaoServ.vue",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/GridComissaoUsu.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
       "_servico-a17c8dc2.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/EditComissaoServ.vue",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/FormEditComissaoServ.vue",
       "_maska-1eacf752.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Servico/DelComissaoServ.vue",
       "_funcionario-b96a7293.js",
       "resources/js/Pages/Financeiro/Components/Comissoes/Usuario/EditComissaoUsu.vue",
@@ -1751,24 +1751,24 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaServicos-f3637054.js",
+    "file": "assets/ListaServicos-c7f21e2d.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Financeiro/Components/Servicos/GridServico.vue",
       "resources/js/Pages/Financeiro/Components/Servicos/AddServico.vue",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
       "_servico-a17c8dc2.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Financeiro/Components/Servicos/EditServico.vue",
       "resources/js/Pages/Financeiro/Components/Servicos/FormEditServico.vue",
       "_maska-1eacf752.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "resources/js/Pages/Financeiro/Components/Servicos/DelServico.vue",
       "resources/js/Pages/Financeiro/Components/Servicos/FormAddServico.vue"
     ],
@@ -1779,15 +1779,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModeloPagina-ece8a5a0.js",
+    "file": "assets/ModeloPagina-b39dbbdf.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/ModeloPagina.vue"
@@ -1796,18 +1796,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/CadastroLeds-0d2f9039.js",
+    "file": "assets/CadastroLeds-a9ac8715.js",
     "imports": [
       "resources/js/app.js",
       "_painel_conv-45a82d16.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_CheckIcon-28cc627a.js",
-      "_ExclamationTriangleIcon-d5900105.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_CheckIcon-493f1e38.js",
+      "_ExclamationTriangleIcon-29be536c.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/CadastroLeds.vue"
@@ -1816,27 +1816,27 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddPainel-e0549413.js",
+    "file": "assets/AddPainel-7e71d5c0.js",
     "imports": [
       "resources/js/app.js",
       "resources/js/Pages/Paineis/Components/FormAddPainel/StepOnePainel.vue",
       "resources/js/Pages/Paineis/Components/FormAddPainel/StepTwoPainel.vue",
-      "_toastr-8e417190.js",
-      "_CheckIcon-28cc627a.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js"
+      "_toastr-15239ac2.js",
+      "_CheckIcon-493f1e38.js",
+      "_transition-46363922.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/AddPainel.vue"
   },
   "resources/js/Pages/Paineis/Components/DelPainel.vue": {
-    "file": "assets/DelPainel-ddf9af18.js",
+    "file": "assets/DelPainel-b6e630dc.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/DelPainel.vue"
@@ -1845,12 +1845,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepOnePainel-5214830a.js",
+    "file": "assets/StepOnePainel-62090823.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/FormAddPainel/StepOnePainel.vue"
@@ -1859,12 +1859,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepTwoPainel-e18c4e70.js",
+    "file": "assets/StepTwoPainel-98768d42.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/FormAddPainel/StepTwoPainel.vue"
@@ -1873,13 +1873,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalAddPainCli-632d3e63.js",
+    "file": "assets/ModalAddPainCli-cfca32a4.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/ModalAddPainCli.vue"
@@ -1888,12 +1888,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalCancelRes-e76b66ab.js",
+    "file": "assets/ModalCancelRes-dc0c0a43.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/ModalCancelRes.vue"
@@ -1902,15 +1902,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalWpp-3b8ea8f5.js",
+    "file": "assets/ModalWpp-cfdacf19.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_functions-1352e57d.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js"
+      "_toastr-d21c17ef.js",
+      "_functions-a8649706.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/Components/ModalWpp.vue"
@@ -1919,27 +1919,27 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DispPaineis-414614a6.js",
+    "file": "assets/DispPaineis-7f2bd71d.js",
     "imports": [
       "resources/js/app.js",
       "_painel_conv-45a82d16.js",
       "_regiao-35565801.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/Pages/Paineis/Components/ModalCancelRes.vue",
       "resources/js/Pages/Paineis/Components/ModalWpp.vue",
       "resources/js/Pages/Reservas/Components/ModalPiRes.vue",
-      "_functions-1352e57d.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_html2pdf-d5385840.js",
+      "_functions-a8649706.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_html2pdf-0fe10a0f.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue",
       "_maska-1eacf752.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepTwoPi.vue",
-      "_UserCircleIcon-ec29e69d.js",
+      "_UserCircleIcon-3e36231f.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepThreePi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFourPi.vue",
       "_sweetalert2.esm.all-df3a4912.js",
@@ -1953,21 +1953,21 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ListaPaineis-f03b1a3d.js",
+    "file": "assets/ListaPaineis-204d5d89.js",
     "imports": [
       "resources/js/app.js",
       "_painel_conv-45a82d16.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-8e417190.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Paineis/Components/AddPainel.vue",
       "resources/js/Pages/Paineis/Components/DelPainel.vue",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
       "resources/js/Pages/Paineis/Components/FormAddPainel/StepOnePainel.vue",
       "resources/js/Pages/Paineis/Components/FormAddPainel/StepTwoPainel.vue",
-      "_CheckIcon-28cc627a.js"
+      "_CheckIcon-493f1e38.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Paineis/ListaPaineis.vue"
@@ -1976,66 +1976,66 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Edit-ceebebd6.js",
+    "file": "assets/Edit-37908823.js",
     "imports": [
-      "_AuthenticatedLayout-1cd1df9e.js",
+      "_AuthenticatedLayout-28a62464.js",
       "resources/js/Pages/Profile/Partials/DeleteUserForm.vue",
       "resources/js/Pages/Profile/Partials/UpdatePasswordForm.vue",
       "resources/js/Pages/Profile/Partials/UpdateProfileInformationForm.vue",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
       "__plugin-vue_export-helper-c27b6911.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js"
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Profile/Edit.vue"
   },
   "resources/js/Pages/Profile/Partials/DeleteUserForm.vue": {
-    "file": "assets/DeleteUserForm-16c33700.js",
+    "file": "assets/DeleteUserForm-36167a59.js",
     "imports": [
       "resources/js/app.js",
       "__plugin-vue_export-helper-c27b6911.js",
-      "_TextInput-31e1b8d8.js",
-      "_index-20d0a3c1.js"
+      "_TextInput-ea5e9180.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Profile/Partials/DeleteUserForm.vue"
   },
   "resources/js/Pages/Profile/Partials/UpdatePasswordForm.vue": {
-    "file": "assets/UpdatePasswordForm-c7aac9f2.js",
+    "file": "assets/UpdatePasswordForm-991d377a.js",
     "imports": [
       "resources/js/app.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Profile/Partials/UpdatePasswordForm.vue"
   },
   "resources/js/Pages/Profile/Partials/UpdateProfileInformationForm.vue": {
-    "file": "assets/UpdateProfileInformationForm-1797de73.js",
+    "file": "assets/UpdateProfileInformationForm-6002a3b3.js",
     "imports": [
       "resources/js/app.js",
-      "_TextInput-31e1b8d8.js",
-      "_PrimaryButton-fb2044fd.js",
-      "_index-20d0a3c1.js",
+      "_TextInput-ea5e9180.js",
+      "_PrimaryButton-1091d7be.js",
+      "_index-eb89746b.js",
       "__plugin-vue_export-helper-c27b6911.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Profile/Partials/UpdateProfileInformationForm.vue"
   },
   "resources/js/Pages/Relatorios/Financeiro/RelComissoes.vue": {
-    "file": "assets/RelComissoes-bce50e48.js",
+    "file": "assets/RelComissoes-bff40285.js",
     "imports": [
       "resources/js/app.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js"
+      "_transition-46363922.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Financeiro/RelComissoes.vue"
@@ -2044,15 +2044,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelLancamentos-c4ac4817.js",
+    "file": "assets/RelLancamentos-2a4ad127.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Financeiro/RelLancamentos.vue"
@@ -2061,15 +2061,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/MapaOcupacaoLed-0d2d7ad6.js",
+    "file": "assets/MapaOcupacaoLed-c959e164.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Led/MapaOcupacaoLed.vue"
@@ -2078,15 +2078,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelReservasLed-9c9e1f31.js",
+    "file": "assets/RelReservasLed-9600d4d2.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Led/RelReservasLed.vue"
@@ -2095,16 +2095,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelOcupacao-72c0a60e.js",
+    "file": "assets/RelOcupacao-8f57b5df.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Ocupacao/RelOcupacao.vue"
@@ -2113,16 +2113,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelPainelBisemana-95089430.js",
+    "file": "assets/RelPainelBisemana-7ea3e785.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/PaineisXBisemana/RelPainelBisemana.vue"
@@ -2131,15 +2131,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelPainXCli-e08c9dad.js",
+    "file": "assets/RelPainXCli-9e5e437f.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
-      "_toastr-f5a53f2f.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
+      "_toastr-d21c17ef.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/PaineisXClientes/RelPainXCli.vue"
@@ -2151,12 +2151,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelPi-ec50e5b7.js",
+    "file": "assets/RelPi-8804387a.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_html2pdf-d5385840.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_html2pdf-0fe10a0f.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Pi/RelPi.vue"
@@ -2165,15 +2165,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelColagem-0a0ea8b3.js",
+    "file": "assets/RelColagem-86c7acf2.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/RelColagem.vue"
@@ -2182,16 +2182,16 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/RelReservaCliente-12cbc813.js",
+    "file": "assets/RelReservaCliente-c880689a.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Relatorios/Reservas/RelReservaCliente.vue"
@@ -2200,21 +2200,21 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/AddReserva-2a5aeaba.js",
+    "file": "assets/AddReserva-f6acd273.js",
     "imports": [
       "resources/js/app.js",
       "_painel_conv-45a82d16.js",
       "_regiao-35565801.js",
-      "_functions-1352e57d.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_toastr-8e417190.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
+      "_functions-a8649706.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_toastr-15239ac2.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
       "_trix-70f68539.js",
-      "_html2pdf-d5385840.js"
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/AddReserva.vue"
@@ -2223,40 +2223,40 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/DelReserva-6a48e654.js",
+    "file": "assets/DelReserva-1d9aed68.js",
     "imports": [
       "resources/js/app.js",
-      "_functions-1352e57d.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
+      "_functions-a8649706.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
       "_trix-70f68539.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-f5a53f2f.js",
-      "_html2pdf-d5385840.js"
+      "_transition-46363922.js",
+      "_toastr-d21c17ef.js",
+      "_html2pdf-0fe10a0f.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/DelReserva.vue"
   },
   "resources/js/Pages/Reservas/Components/EditReserva.vue": {
-    "file": "assets/EditReserva-13778c8f.js",
+    "file": "assets/EditReserva-214c788e.js",
     "imports": [
-      "_toastr-8e417190.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_toastr-15239ac2.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "resources/js/app.js",
-      "_transition-c8ffd7d4.js",
-      "_index-20d0a3c1.js"
+      "_transition-46363922.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/EditReserva.vue"
   },
   "resources/js/Pages/Reservas/Components/FormPI/StepFivePi.vue": {
-    "file": "assets/StepFivePi-4087f2bd.js",
+    "file": "assets/StepFivePi-d6aafb9c.js",
     "imports": [
       "_trix-70f68539.js",
       "resources/js/app.js",
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/FormPI/StepFivePi.vue"
@@ -2265,26 +2265,26 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepFourPi-2c4b5d09.js",
+    "file": "assets/StepFourPi-8cab57b2.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_UserCircleIcon-ec29e69d.js",
-      "_toastr-8e417190.js"
+      "_UserCircleIcon-3e36231f.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/FormPI/StepFourPi.vue"
   },
   "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue": {
-    "file": "assets/StepOnePi-3ac66ec5.js",
+    "file": "assets/StepOnePi-a337688b.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue"
@@ -2293,13 +2293,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepThreePi-9c4fc62d.js",
+    "file": "assets/StepThreePi-a88043e5.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_UserCircleIcon-ec29e69d.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_UserCircleIcon-3e36231f.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/FormPI/StepThreePi.vue"
@@ -2308,13 +2308,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepTwoPi-0b15788c.js",
+    "file": "assets/StepTwoPi-72b47902.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_UserCircleIcon-ec29e69d.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_UserCircleIcon-3e36231f.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/FormPI/StepTwoPi.vue"
@@ -2323,11 +2323,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridPaineisReserva-0ad1174e.js",
+    "file": "assets/GridPaineisReserva-09e51b97.js",
     "imports": [
+      "_painel_conv-45a82d16.js",
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/GridPaineisReserva.vue"
@@ -2336,12 +2337,12 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalExtenderReservaLed-ec563eed.js",
+    "file": "assets/ModalExtenderReservaLed-31c64416.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/Components/ModalExtenderReservaLed.vue"
@@ -2350,22 +2351,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalPiRes-f2bfef76.js",
+    "file": "assets/ModalPiRes-4e2addc7.js",
     "imports": [
-      "_toastr-f5a53f2f.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepTwoPi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepThreePi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFourPi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFivePi.vue",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_XMarkIcon-671d05de.js",
+      "_XMarkIcon-614342ec.js",
       "resources/js/app.js",
-      "_transition-c8ffd7d4.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js",
+      "_transition-46363922.js",
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js",
       "_maska-1eacf752.js",
-      "_UserCircleIcon-ec29e69d.js",
+      "_UserCircleIcon-3e36231f.js",
       "_trix-70f68539.js"
     ],
     "isDynamicEntry": true,
@@ -2375,11 +2376,11 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/GridPaineisSemPi-21beced3.js",
+    "file": "assets/GridPaineisSemPi-111761c7.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-8e417190.js",
-      "_index-20d0a3c1.js"
+      "_toastr-15239ac2.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/ComponentsResSemPi/GridPaineisSemPi.vue"
@@ -2388,18 +2389,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ReservaLeds-fd49642b.js",
+    "file": "assets/ReservaLeds-a8b5ff18.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
-      "_CheckIcon-28cc627a.js",
-      "_ExclamationTriangleIcon-d5900105.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js"
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
+      "_CheckIcon-493f1e38.js",
+      "_ExclamationTriangleIcon-29be536c.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Reservas/ReservaLeds.vue"
@@ -2408,31 +2409,31 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ReservaPaineisCli-88dfc06c.js",
+    "file": "assets/ReservaPaineisCli-a9744060.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
       "resources/js/Pages/Reservas/Components/AddReserva.vue",
       "resources/js/Pages/Reservas/Components/DelReserva.vue",
-      "_vue-multiselect.esm-942ec247.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
       "resources/js/Pages/Reservas/Components/GridPaineisReserva.vue",
       "resources/js/Pages/Reservas/Components/ModalPiRes.vue",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js",
       "_painel_conv-45a82d16.js",
       "_regiao-35565801.js",
-      "_functions-1352e57d.js",
-      "_html2pdf-d5385840.js",
-      "_ClipboardDocumentCheckIcon-f67e811a.js",
+      "_functions-a8649706.js",
+      "_html2pdf-0fe10a0f.js",
+      "_ClipboardDocumentCheckIcon-ae3c2d60.js",
       "_sweetalert2.esm.all-df3a4912.js",
       "_trix-70f68539.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue",
       "_maska-1eacf752.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepTwoPi.vue",
-      "_UserCircleIcon-ec29e69d.js",
+      "_UserCircleIcon-3e36231f.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepThreePi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFourPi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFivePi.vue"
@@ -2444,22 +2445,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ReservaSemPi-00806693.js",
+    "file": "assets/ReservaSemPi-dd867129.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_toastr-f5a53f2f.js",
-      "_vue-multiselect.esm-942ec247.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_toastr-d21c17ef.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
       "resources/js/Pages/Reservas/ComponentsResSemPi/GridPaineisSemPi.vue",
       "resources/js/Pages/Reservas/Components/ModalPiRes.vue",
-      "_index-20d0a3c1.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
+      "_toastr-15239ac2.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepOnePi.vue",
       "_maska-1eacf752.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepTwoPi.vue",
-      "_UserCircleIcon-ec29e69d.js",
+      "_UserCircleIcon-3e36231f.js",
       "resources/js/Pages/Reservas/Components/FormPI/StepThreePi.vue",
       "resources/js/Pages/Reservas/Components/FormPI/StepFourPi.vue",
       "_sweetalert2.esm.all-df3a4912.js",
@@ -2473,17 +2474,17 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/ModalVenda-7cbdbc8a.js",
+    "file": "assets/ModalVenda-88984f5e.js",
     "imports": [
       "resources/js/Pages/Vendas/Components/StepTwoVenda.vue",
       "resources/js/Pages/Vendas/Components/StepFourVenda.vue",
       "resources/js/Pages/Vendas/Components/StepFiveVenda.vue",
-      "_index-20d0a3c1.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_UserCircleIcon-ec29e69d.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_UserCircleIcon-3e36231f.js",
       "_maska-1eacf752.js",
       "_trix-70f68539.js"
     ],
@@ -2491,11 +2492,11 @@
     "src": "resources/js/Pages/Vendas/Components/ModalVenda.vue"
   },
   "resources/js/Pages/Vendas/Components/StepFiveVenda.vue": {
-    "file": "assets/StepFiveVenda-dce83941.js",
+    "file": "assets/StepFiveVenda-5f41e944.js",
     "imports": [
       "_trix-70f68539.js",
       "resources/js/app.js",
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Vendas/Components/StepFiveVenda.vue"
@@ -2504,15 +2505,15 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepFourVenda-09c09aa9.js",
+    "file": "assets/StepFourVenda-9c35a990.js",
     "imports": [
       "resources/js/app.js",
       "_maska-1eacf752.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_UserCircleIcon-ec29e69d.js",
-      "_toastr-8e417190.js"
+      "_UserCircleIcon-3e36231f.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Vendas/Components/StepFourVenda.vue"
@@ -2521,13 +2522,13 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/StepTwoVenda-d58dcb75.js",
+    "file": "assets/StepTwoVenda-e139c90f.js",
     "imports": [
       "resources/js/app.js",
-      "_toastr-f5a53f2f.js",
-      "_index-20d0a3c1.js",
-      "_UserCircleIcon-ec29e69d.js",
-      "_toastr-8e417190.js"
+      "_toastr-d21c17ef.js",
+      "_index-eb89746b.js",
+      "_UserCircleIcon-3e36231f.js",
+      "_toastr-15239ac2.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/Pages/Vendas/Components/StepTwoVenda.vue"
@@ -2541,19 +2542,19 @@
       "assets/LancarVenda-292e7d85.css",
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/LancarVenda-2d6b7f73.js",
+    "file": "assets/LancarVenda-93483212.js",
     "imports": [
       "resources/js/app.js",
-      "_AuthenticatedLayout-1cd1df9e.js",
-      "_vue-multiselect.esm-942ec247.js",
-      "_index-20d0a3c1.js",
+      "_AuthenticatedLayout-28a62464.js",
+      "_vue-multiselect.esm-f6fcfce1.js",
+      "_index-eb89746b.js",
       "resources/js/Pages/Vendas/Components/ModalVenda.vue",
-      "_toastr-f5a53f2f.js",
-      "_toastr-8e417190.js",
-      "_transition-c8ffd7d4.js",
-      "_XMarkIcon-671d05de.js",
+      "_toastr-d21c17ef.js",
+      "_toastr-15239ac2.js",
+      "_transition-46363922.js",
+      "_XMarkIcon-614342ec.js",
       "resources/js/Pages/Vendas/Components/StepTwoVenda.vue",
-      "_UserCircleIcon-ec29e69d.js",
+      "_UserCircleIcon-3e36231f.js",
       "resources/js/Pages/Vendas/Components/StepFourVenda.vue",
       "_maska-1eacf752.js",
       "_sweetalert2.esm.all-df3a4912.js",
@@ -2582,9 +2583,9 @@
       "resources/js/react/Pages/Reservas/SemPI/Index.jsx",
       "resources/js/react/Pages/Vendas/Lancar/Index.jsx"
     ],
-    "file": "assets/app-react-ce6173f9.js",
+    "file": "assets/app-react-6b763acc.js",
     "imports": [
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isEntry": true,
     "src": "resources/js/app-react.jsx"
@@ -2737,23 +2738,23 @@
       "resources/js/Pages/Vendas/Components/StepTwoVenda.vue",
       "resources/js/Pages/Vendas/LancarVenda.vue"
     ],
-    "file": "assets/app-9ebcf50e.js",
+    "file": "assets/app-1fd8661d.js",
     "imports": [
-      "_index-20d0a3c1.js"
+      "_index-eb89746b.js"
     ],
     "isEntry": true,
     "src": "resources/js/app.js"
   },
   "resources/js/react/Pages/Dashboard/Index.jsx": {
-    "file": "assets/Index-afa7fc83.js",
+    "file": "assets/Index-d046045a.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_badge-5ca3995d.js",
-      "_KpiCard-ed0a3f1d.js",
+      "_badge-0ec55cd2.js",
+      "_KpiCard-f0624131.js",
       "_chart-2da56eb9.js",
-      "_layers-8458f2c7.js",
-      "_calendar-range-6235d58e.js",
-      "_index-20d0a3c1.js"
+      "_layers-eaee599c.js",
+      "_calendar-range-9fff626b.js",
+      "_index-eb89746b.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Dashboard/Index.jsx"
@@ -2762,22 +2763,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-b7c41cdd.js",
+    "file": "assets/Index-a247f472.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_textarea-74bcb25e.js",
-      "_KpiCard-ed0a3f1d.js",
-      "_refresh-ccw-34f4cf77.js",
-      "_plus-cc65e906.js",
-      "_circle-check-aad59e07.js",
-      "_clock-1b7e9a50.js",
-      "_circle-alert-ffcdb758.js",
-      "_trash-2-e51e0ce8.js",
-      "_chevron-right-346e8f65.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_textarea-854a82dd.js",
+      "_KpiCard-f0624131.js",
+      "_refresh-ccw-bd9ea278.js",
+      "_plus-82f95059.js",
+      "_circle-check-2e9416b4.js",
+      "_clock-c8a34ed0.js",
+      "_circle-alert-0aee4ae8.js",
+      "_trash-2-4ab169d4.js",
+      "_chevron-right-42792df0.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Financeiro/Caixa/Index.jsx"
@@ -2786,20 +2787,20 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-dcb2a592.js",
+    "file": "assets/Index-d0f8fec4.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_circle-check-aad59e07.js",
-      "_sliders-horizontal-3139ee0f.js",
-      "_plus-cc65e906.js",
-      "_circle-alert-ffcdb758.js",
-      "_refresh-ccw-34f4cf77.js",
-      "_trash-2-e51e0ce8.js",
-      "_chevron-right-346e8f65.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_circle-check-2e9416b4.js",
+      "_sliders-horizontal-720aa17f.js",
+      "_plus-82f95059.js",
+      "_circle-alert-0aee4ae8.js",
+      "_refresh-ccw-bd9ea278.js",
+      "_trash-2-4ab169d4.js",
+      "_chevron-right-42792df0.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Financeiro/Comissoes/Index.jsx"
@@ -2808,19 +2809,19 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-9a491905.js",
+    "file": "assets/Index-50dbf6ec.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_refresh-cw-54c3b509.js",
-      "_plus-cc65e906.js",
-      "_layers-8458f2c7.js",
-      "_sliders-horizontal-3139ee0f.js",
-      "_tv-ad8d5fc7.js",
-      "_trash-2-e51e0ce8.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_refresh-cw-cf1aae35.js",
+      "_plus-82f95059.js",
+      "_layers-eaee599c.js",
+      "_sliders-horizontal-720aa17f.js",
+      "_tv-ee585c69.js",
+      "_trash-2-4ab169d4.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Paineis/Lista/Index.jsx"
@@ -2829,22 +2830,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-cfc3acdb.js",
+    "file": "assets/Index-2d63e195.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_textarea-74bcb25e.js",
-      "_calendar-range-6235d58e.js",
-      "_tv-ad8d5fc7.js",
-      "_refresh-cw-54c3b509.js",
-      "_plus-cc65e906.js",
-      "_trash-2-e51e0ce8.js",
-      "_circle-check-aad59e07.js",
-      "_calendar-0d8e5143.js",
-      "_clock-1b7e9a50.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_textarea-854a82dd.js",
+      "_calendar-range-9fff626b.js",
+      "_tv-ee585c69.js",
+      "_refresh-cw-cf1aae35.js",
+      "_plus-82f95059.js",
+      "_trash-2-4ab169d4.js",
+      "_circle-check-2e9416b4.js",
+      "_calendar-3196ccb5.js",
+      "_clock-c8a34ed0.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Reservas/Index.jsx"
@@ -2853,18 +2854,18 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-7dd94c33.js",
+    "file": "assets/Index-f0c93f64.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_tv-ad8d5fc7.js",
-      "_calendar-range-6235d58e.js",
-      "_chevron-right-346e8f65.js",
-      "_refresh-cw-54c3b509.js",
-      "_clock-1b7e9a50.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_tv-ee585c69.js",
+      "_calendar-range-9fff626b.js",
+      "_chevron-right-42792df0.js",
+      "_refresh-cw-cf1aae35.js",
+      "_clock-c8a34ed0.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Reservas/MapaOcupacao/Index.jsx"
@@ -2873,23 +2874,23 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-cc765f41.js",
+    "file": "assets/Index-b7f077ea.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_textarea-74bcb25e.js",
-      "_calendar-0d8e5143.js",
-      "_clock-1b7e9a50.js",
-      "_layers-8458f2c7.js",
-      "_refresh-cw-54c3b509.js",
-      "_circle-alert-ffcdb758.js",
-      "_chevron-right-346e8f65.js",
-      "_loader-circle-b6da6753.js",
-      "_trash-2-e51e0ce8.js",
-      "_circle-check-aad59e07.js"
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_textarea-854a82dd.js",
+      "_calendar-3196ccb5.js",
+      "_clock-c8a34ed0.js",
+      "_layers-eaee599c.js",
+      "_refresh-cw-cf1aae35.js",
+      "_circle-alert-0aee4ae8.js",
+      "_chevron-right-42792df0.js",
+      "_loader-circle-a6d85218.js",
+      "_trash-2-4ab169d4.js",
+      "_circle-check-2e9416b4.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Reservas/SemPI/Index.jsx"
@@ -2898,22 +2899,22 @@
     "css": [
       "assets/toastr-b6a82ad0.css"
     ],
-    "file": "assets/Index-152bd17e.js",
+    "file": "assets/Index-d3de2adf.js",
     "imports": [
       "resources/js/app-react.jsx",
-      "_index-20d0a3c1.js",
-      "_toastr-8e417190.js",
+      "_index-eb89746b.js",
+      "_toastr-15239ac2.js",
       "_sweetalert2.esm.all-df3a4912.js",
-      "_badge-5ca3995d.js",
-      "_dialog-b3b5bc98.js",
-      "_textarea-74bcb25e.js",
-      "_calendar-0d8e5143.js",
-      "_plus-cc65e906.js",
-      "_refresh-cw-54c3b509.js",
-      "_loader-circle-b6da6753.js",
-      "_chevron-right-346e8f65.js",
-      "_trash-2-e51e0ce8.js",
-      "_circle-check-aad59e07.js"
+      "_badge-0ec55cd2.js",
+      "_dialog-95beb964.js",
+      "_textarea-854a82dd.js",
+      "_calendar-3196ccb5.js",
+      "_plus-82f95059.js",
+      "_refresh-cw-cf1aae35.js",
+      "_loader-circle-a6d85218.js",
+      "_chevron-right-42792df0.js",
+      "_trash-2-4ab169d4.js",
+      "_circle-check-2e9416b4.js"
     ],
     "isDynamicEntry": true,
     "src": "resources/js/react/Pages/Vendas/Lancar/Index.jsx"
