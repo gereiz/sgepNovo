@@ -339,7 +339,7 @@ const bsIntervalCount = computed(() => {
                         <label for="cliente">Cliente</label>
                         <multiselect :disabled="idBisemana == 0"
                             v-model="idCliente"
-                            :options="clientesComReserva"
+                            :options="clientes"
                             :custom-label="clienteLista"
                             selectLabel="Enter para selecionar"
                             :multiple="false"

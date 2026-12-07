@@ -196,7 +196,9 @@ function handleClickOutside(e) {
 }
 
 function changeEdit() {
-  edit.value = !edit.value;
+  if (edit.value === false) {
+    edit.value = true;
+  }
 }
 
 async function loadInitialData() {
